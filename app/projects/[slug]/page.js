@@ -30,7 +30,7 @@ export default function ProjectDetail({ params }) {
         </div>
       )}
       <div className={`project-visual detail-visual accent-${p.accent}`} aria-hidden="true">
-        <span className="project-icon" style={{ fontSize: 110 }}>{p.icon}</span><span className="project-visual-dots" />
+        {p.image ? <img src={p.image} alt="" style={{width:"100%",height:"100%",objectFit:"cover",position:"absolute",inset:0}}/> : <span className="project-icon" style={{ fontSize: 110 }}>{p.icon}</span>}<span className="project-visual-dots" />
       </div>
       <h2>The Problem</h2><p className="body">{p.problem}</p>
       <h2>The Solution</h2><p className="body">{p.solution}</p>

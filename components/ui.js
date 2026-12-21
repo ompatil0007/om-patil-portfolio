@@ -39,7 +39,7 @@ export function ProjectCard({ p, index }) {
     <Reveal delay={index * 70}>
       <Link href={`/projects/${p.slug}`} className="project-card">
         <div className={`project-visual accent-${p.accent}`} aria-hidden="true">
-          <span className="project-icon">{p.icon}</span>
+          {p.image ? <img src={p.image} alt="" style={{width:"100%",height:"100%",objectFit:"cover",position:"absolute",inset:0}}/> : <span className="project-icon">{p.icon}</span>}
           <span className="project-visual-dots" />
         </div>
         <div className="project-body">

@@ -132,7 +132,9 @@ to campus platforms built for real students.*
 | **UrbanPlanAI** | Seven-model city recommendation engine over 50 Indian cities | Custom *Survival Difficulty Metric* · IEEE-format research paper |
 | **CampusFlow** | Android campus facilities platform | 8 user roles · 70+ FastAPI endpoints · ISTE National participant, department runner-up |
 | **Dual-Hybrid Agentic RAG** | Vector + vectorless retrieval orchestrated by agents | Semantic + exact retrieval fused · grounded answers |
-| **replica** | Campus print & xerox ordering platform | Real UPI payments · shop queue · Cloudflare + Supabase |
+![ЯReplica](public/replica-github.svg)
+
+| **ЯReplica** | Campus print & xerox platform + WhatsApp agent | Real UPI payments · WhatsApp ordering agent (English/Hinglish/Marathi) · shop queue · Cloudflare + Supabase |
 | **AI EdTech Automation Extension** | Browser extension for workflow & assessment automation | In-browser AI assistance |
 | **AI Notes Summarizer** | NLP notes-to-summary utility | Revision-first summaries for students |
 
